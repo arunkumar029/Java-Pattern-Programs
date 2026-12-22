@@ -16,4 +16,4 @@ public class looppatterns6{
             System.out.println();
         }
     }
-}
+
